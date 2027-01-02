@@ -18,6 +18,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Extract CSMS source
+        run: unzip -o CSMS-Final-Project.zip -d .
+
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
